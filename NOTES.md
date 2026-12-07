@@ -1,0 +1,9 @@
+- Broke: `min_years` took the last number ("0-2 yrs" read as 2); city aliases and duplicate matching were case-sensitive.
+- Broke: duplicates were removed before the fresher filter, so a senior copy could hide a fresher one.
+- Changed: fixed those (fresher feed 132 → 176 posts); duplicates now keep a fresher copy first, then the newest.
+- Changed: experience parsing handles decimals, months, "no experience", and no longer matches "international" as intern.
+- Added: `search()`, FastAPI `GET /jobs?city=&q=&fresher_only=`, new tests, `requirements.txt`, `pytest.ini`, README.
+- Discarded: repeat posts with the same company + title + city, even if URLs differ (matching by URL was not used).
+- Not done: the frontend page (track 3).
+- Not handled: "not for freshers" passes as fresher; "entry level" doesn't; "up to 2 years" reads as 2; non-text values can crash.
+- Untested: Python other than 3.13, and macOS/Linux.
