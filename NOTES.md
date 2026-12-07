@@ -6,4 +6,4 @@
 - Discarded: repeat posts with the same company + title + city, even if URLs differ (matching by URL was not used).
 - Not done: the frontend page (track 3).
 - Not handled: "not for freshers" passes as fresher; "entry level" doesn't; "up to 2 years" reads as 2; non-text values can crash.
-- Untested: Python other than 3.13, and macOS/Linux.
+- Untested: Python other than 3.13; the test suite on macOS/Linux.
